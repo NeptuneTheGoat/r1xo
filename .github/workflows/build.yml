@@ -33,6 +33,8 @@ jobs:
           path: |
             build/bin/Win32/${{ matrix.configuration }}/r1xo.dll
             build/bin/Win32/${{ matrix.configuration }}/r1xo.exe
+            build/bin/Win32/${{ matrix.configuration }}/r1-iips.dll
+            build/bin/Win32/${{ matrix.configuration }}/r1-version.dll
 
       - uses: astral-sh/setup-uv@v3
         if: matrix.configuration == 'Release'
